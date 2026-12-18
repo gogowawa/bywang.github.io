@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>汪冰滢 (Bingying Wang) · Research Profile</title>
+  <meta name="description" content="汪冰滢（Bingying Wang），南京信息工程大学讲师，研究方向为车联网资源分配、接入层协议设计与车载边缘计算。" />
+  <link rel="canonical" href="https://bywang.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="nuist-pill">
+          <img src="assets/nuist-logo.png" alt="南京信息工程大学" class="nuist-logo" />
+        </div>
+
+        <div class="profile-header">
+          <img src="assets/avatar.jpg" alt="汪冰滢" class="avatar" />
+          <div>
+            <h1 id="sb-name" class="sb-name">汪冰滢</h1>
+            <p id="sb-subname" class="sb-subname">Bingying Wang</p>
+            <span id="sb-role" class="role-badge">讲师 · IEEE Member</span>
+          </div>
+        </div>
+
+        <p id="sb-aff" class="sb-aff"></p>
+
+        <div class="sb-links">
+          <a id="sb-email" href="mailto:bywang@nuist.edu.cn" class="sb-link-item">
+            <span class="dot"></span><span>bywang@nuist.edu.cn</span>
+          </a>
+          <div class="sb-link-item">
+            <span class="dot dot-teal"></span><span id="sb-loc">江苏省南京市宁六路219号</span>
+          </div>
+          <a href="https://ieeexplore.ieee.org/author/37088916167" target="_blank" rel="noopener" class="sb-btn">
+            <span data-label="ieeeProfile">IEEE Xplore 主页</span> ↗
+          </a>
+        </div>
+
+        <nav class="sb-nav" aria-label="板块导航">
+          <a href="#overview" class="sb-nav-link" data-nav="about">个人简介</a>
+          <a href="#experience" class="sb-nav-link" data-nav="experience">教育与工作</a>
+          <a href="#publications" class="sb-nav-link" data-nav="publications">学术论文</a>
+          <a href="#grants-patents" class="sb-nav-link" data-nav="projects">项目与专利</a>
+          <a href="#service" class="sb-nav-link" data-nav="service">学术兼职</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-controls">
+        <button id="lang-toggle" type="button" class="ctrl-btn">EN / 中文</button>
+        <button id="theme-toggle" type="button" class="ctrl-btn" aria-label="切换浅色或深色模式">🌙 深色</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section id="overview" class="bento-section">
+        <div class="bento-metrics" id="metrics-grid"></div>
+
+        <div class="bento-card bio-card">
+          <div class="card-kicker" data-nav="about">个人简介</div>
+          <div id="bio-text" class="bio-text"></div>
+          <div id="research-pills" class="pill-wrap"></div>
+        </div>
+      </section>
+
+      <section id="experience" class="bento-section">
+        <div class="section-label" data-nav="experience">教育与工作</div>
+        <div class="bento-two">
+          <div class="bento-card">
+            <h2 class="card-title" data-label="work">工作经历</h2>
+            <div id="work-list" class="item-list"></div>
+          </div>
+          <div class="bento-card">
+            <h2 class="card-title" data-label="education">教育经历</h2>
+            <div id="edu-list" class="item-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="publications" class="bento-section">
+        <div class="pub-header-row">
+          <div>
+            <div class="section-label" data-label="publications">学术论文</div>
+            <p id="pub-sub" class="muted-sub"></p>
+          </div>
+          <input id="pub-search" type="search" class="search-input" placeholder="检索论文..." aria-label="检索论文" />
+        </div>
+
+        <div id="pub-filters" class="filter-bar"></div>
+        <div id="pub-cards" class="pub-grid"></div>
+      </section>
+
+      <section id="grants-patents" class="bento-section">
+        <div class="bento-two">
+          <div class="bento-card">
+            <h2 class="card-title" data-label="projects">科研项目</h2>
+            <div id="project-list" class="item-list"></div>
+          </div>
+          <div class="bento-card">
+            <h2 class="card-title" data-label="patents">发明专利</h2>
+            <div id="patent-list" class="item-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="service" class="bento-section">
+        <div class="bento-card">
+          <h2 class="card-title" data-label="service">学术兼职与荣誉</h2>
+          <div id="service-grid" class="service-chips"></div>
+        </div>
+      </section>
+
+      <footer class="main-footer">
+        <span id="footer-note">个人学术主页 · 部署于 GitHub Pages (bywang.github.io)</span>
+        <span>© <span id="footer-year"></span> bywang.github.io</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
